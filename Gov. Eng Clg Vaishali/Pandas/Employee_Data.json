@@ -1,0 +1,308 @@
+[
+ {
+  "Employee_ID": "E001",
+  "Name": "Employee_1",
+  "Age": 50,
+  "Gender": "Female",
+  "Department": "Sales",
+  "Salary": 81879,
+  "Experience_Years": 20,
+  "Performance_Rating": 3
+ },
+ {
+  "Employee_ID": "E002",
+  "Name": "Employee_2",
+  "Age": 54,
+  "Gender": "Male",
+  "Department": "Finance",
+  "Salary": 64597,
+  "Experience_Years": 33,
+  "Performance_Rating": 5
+ },
+ {
+  "Employee_ID": "E003",
+  "Name": "Employee_3",
+  "Age": 46,
+  "Gender": "Female",
+  "Department": "Operations",
+  "Salary": 90832,
+  "Experience_Years": 2,
+  "Performance_Rating": 1
+ },
+ {
+  "Employee_ID": "E004",
+  "Name": "Employee_4",
+  "Age": 50,
+  "Gender": "Male",
+  "Department": "Sales",
+  "Salary": 66545,
+  "Experience_Years": 11,
+  "Performance_Rating": 3
+ },
+ {
+  "Employee_ID": "E005",
+  "Name": "Employee_5",
+  "Age": 41,
+  "Gender": "Other",
+  "Department": "HR",
+  "Salary": 39828,
+  "Experience_Years": 28,
+  "Performance_Rating": 4
+ },
+ {
+  "Employee_ID": "E006",
+  "Name": "Employee_6",
+  "Age": 38,
+  "Gender": "Other",
+  "Department": "Marketing",
+  "Salary": 119950,
+  "Experience_Years": 31,
+  "Performance_Rating": 4,
+  "Column10": "Range = ",
+  "Column11": 88151
+ },
+ {
+  "Employee_ID": "E007",
+  "Name": "Employee_7",
+  "Age": 58,
+  "Gender": "Other",
+  "Department": "Sales",
+  "Salary": 98772,
+  "Experience_Years": 35,
+  "Performance_Rating": 2
+ },
+ {
+  "Employee_ID": "E008",
+  "Name": "Employee_8",
+  "Age": 60,
+  "Gender": "Female",
+  "Department": "HR",
+  "Salary": 45598,
+  "Experience_Years": 13,
+  "Performance_Rating": 1,
+  "Column10": " Sample Variance =",
+  "Column11": 746423260.2482762
+ },
+ {
+  "Employee_ID": "E009",
+  "Name": "Employee_9",
+  "Age": 34,
+  "Gender": "Male",
+  "Department": "Marketing",
+  "Salary": 113378,
+  "Experience_Years": 34,
+  "Performance_Rating": 4
+ },
+ {
+  "Employee_ID": "E010",
+  "Name": "Employee_10",
+  "Age": 28,
+  "Gender": "Male",
+  "Department": "HR",
+  "Salary": 119765,
+  "Experience_Years": 33,
+  "Performance_Rating": 4,
+  "Column10": "Std. Deviation = ",
+  "Column11": 27320.747798116292
+ },
+ {
+  "Employee_ID": "E011",
+  "Name": "Employee_11",
+  "Age": 23,
+  "Gender": "Female",
+  "Department": "Marketing",
+  "Salary": 37813,
+  "Experience_Years": 7,
+  "Performance_Rating": 3
+ },
+ {
+  "Employee_ID": "E012",
+  "Name": "Employee_12",
+  "Age": 36,
+  "Gender": "Other",
+  "Department": "Finance",
+  "Salary": 77047,
+  "Experience_Years": 28,
+  "Performance_Rating": 4
+ },
+ {
+  "Employee_ID": "E013",
+  "Name": "Employee_13",
+  "Age": 25,
+  "Gender": "Male",
+  "Department": "IT",
+  "Salary": 85573,
+  "Experience_Years": 19,
+  "Performance_Rating": 5
+ },
+ {
+  "Employee_ID": "E014",
+  "Name": "Employee_14",
+  "Age": 48,
+  "Gender": "Male",
+  "Department": "HR",
+  "Salary": 49893,
+  "Experience_Years": 28,
+  "Performance_Rating": 3
+ },
+ {
+  "Employee_ID": "E015",
+  "Name": "Employee_15",
+  "Age": 47,
+  "Gender": "Other",
+  "Department": "Marketing",
+  "Salary": 95154,
+  "Experience_Years": 1,
+  "Performance_Rating": 2
+ },
+ {
+  "Employee_ID": "E016",
+  "Name": "Employee_16",
+  "Age": 32,
+  "Gender": "Male",
+  "Department": "Marketing",
+  "Salary": 111247,
+  "Experience_Years": 26,
+  "Performance_Rating": 3
+ },
+ {
+  "Employee_ID": "E017",
+  "Name": "Employee_17",
+  "Age": 37,
+  "Gender": "Other",
+  "Department": "HR",
+  "Salary": 92741,
+  "Experience_Years": 4,
+  "Performance_Rating": 3
+ },
+ {
+  "Employee_ID": "E018",
+  "Name": "Employee_18",
+  "Age": 51,
+  "Gender": "Male",
+  "Department": "Sales",
+  "Salary": 31799,
+  "Experience_Years": 2,
+  "Performance_Rating": 4
+ },
+ {
+  "Employee_ID": "E019",
+  "Name": "Employee_19",
+  "Age": 41,
+  "Gender": "Male",
+  "Department": "HR",
+  "Salary": 51054,
+  "Experience_Years": 11,
+  "Performance_Rating": 4
+ },
+ {
+  "Employee_ID": "E020",
+  "Name": "Employee_20",
+  "Age": 57,
+  "Gender": "Male",
+  "Department": "HR",
+  "Salary": 68290,
+  "Experience_Years": 26,
+  "Performance_Rating": 1
+ },
+ {
+  "Employee_ID": "E021",
+  "Name": "Employee_21",
+  "Age": 33,
+  "Gender": "Female",
+  "Department": "HR",
+  "Salary": 73260,
+  "Experience_Years": 5,
+  "Performance_Rating": 4
+ },
+ {
+  "Employee_ID": "E022",
+  "Name": "Employee_22",
+  "Age": 48,
+  "Gender": "Female",
+  "Department": "Marketing",
+  "Salary": 36023,
+  "Experience_Years": 7,
+  "Performance_Rating": 2
+ },
+ {
+  "Employee_ID": "E023",
+  "Name": "Employee_23",
+  "Age": 50,
+  "Gender": "Other",
+  "Department": "Operations",
+  "Salary": 46023,
+  "Experience_Years": 5,
+  "Performance_Rating": 3
+ },
+ {
+  "Employee_ID": "E024",
+  "Name": "Employee_24",
+  "Age": 29,
+  "Gender": "Male",
+  "Department": "Operations",
+  "Salary": 90407,
+  "Experience_Years": 29,
+  "Performance_Rating": 2
+ },
+ {
+  "Employee_ID": "E025",
+  "Name": "Employee_25",
+  "Age": 43,
+  "Gender": "Female",
+  "Department": "Sales",
+  "Salary": 54925,
+  "Experience_Years": 34,
+  "Performance_Rating": 3
+ },
+ {
+  "Employee_ID": "E026",
+  "Name": "Employee_26",
+  "Age": 43,
+  "Gender": "Male",
+  "Department": "Finance",
+  "Salary": 106578,
+  "Experience_Years": 32,
+  "Performance_Rating": 5
+ },
+ {
+  "Employee_ID": "E027",
+  "Name": "Employee_27",
+  "Age": 35,
+  "Gender": "Male",
+  "Department": "Sales",
+  "Salary": 112724,
+  "Experience_Years": 24,
+  "Performance_Rating": 2
+ },
+ {
+  "Employee_ID": "E028",
+  "Name": "Employee_28",
+  "Age": 35,
+  "Gender": "Other",
+  "Department": "Finance",
+  "Salary": 79263,
+  "Experience_Years": 7,
+  "Performance_Rating": 5
+ },
+ {
+  "Employee_ID": "E029",
+  "Name": "Employee_29",
+  "Age": 38,
+  "Gender": "Male",
+  "Department": "Marketing",
+  "Salary": 51197,
+  "Experience_Years": 14,
+  "Performance_Rating": 2
+ },
+ {
+  "Employee_ID": "E030",
+  "Name": "Employee_30",
+  "Age": 56,
+  "Gender": "Other",
+  "Department": "Finance",
+  "Salary": 56327,
+  "Experience_Years": 1,
+  "Performance_Rating": 5
+ }
+]
